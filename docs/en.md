@@ -127,3 +127,5 @@ Everything stays on your local network. `/data` holds the time of the last
 read, the list of shades and scenes (ids and names), the last command of each
 shade and the commands left "not sent" (for the badge, never sent again);
 never the System ID.
+
+Somfy, Somfy MyLink and the Somfy logo are trademarks of SOMFY ACTIVITES SA. This integration is unofficial and is not affiliated with, endorsed or sponsored by SOMFY ACTIVITES SA.

@@ -41,3 +41,5 @@ Ben Dews). See `THIRD_PARTY_NOTICES.md`.
 ## License
 
 Apache-2.0, see `LICENSE`.
+
+Somfy, Somfy MyLink and the Somfy logo are trademarks of SOMFY ACTIVITES SA. This integration is unofficial and is not affiliated with, endorsed or sponsored by SOMFY ACTIVITES SA.

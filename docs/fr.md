@@ -133,3 +133,5 @@ Tout reste sur votre réseau local. `/data` contient l'heure de la dernière
 lecture, la liste des volets et des scènes (identifiants et noms), la dernière
 commande de chaque volet et les commandes restées « non envoyées » (pour le
 badge, jamais renvoyées) ; jamais le System ID.
+
+Somfy, Somfy MyLink et le logo Somfy sont des marques de SOMFY ACTIVITES SA. Cette intégration est non officielle, sans lien avec SOMFY ACTIVITES SA ni approuvée par SOMFY ACTIVITES SA.

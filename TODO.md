@@ -109,3 +109,4 @@ up to date at the end of every milestone.
 - **Store fields for Gladys >= 5.3.0** (not set yet, the manifest stays
   `>=5.1.0`): `keywords` somfy, mylink, rts, volet, store, shutter, blind,
   synergy; `countries` FR, BE, CH, DE, NL, GB, US.
+- Logo (2026-12-09): forbidden. https://www.somfy-group.com/en-en/legal-notices §4: any reproduction, modification or use of the logos, without the express prior consent of SOMFY ACTIVITES SA, is strictly prohibited. Owner SOMFY ACTIVITES SA read there.

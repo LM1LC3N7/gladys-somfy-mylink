@@ -59,3 +59,5 @@ The original library, somfy-mylink-synergy
 (https://github.com/bendews/somfy-mylink-synergy, Copyright (c) 2019 Ben
 Dews, MIT licence), did the reverse engineering of the protocol; no code of
 it is copied here.
+
+Somfy, Somfy MyLink and the Somfy logo are trademarks of SOMFY ACTIVITES SA. This integration is unofficial and is not affiliated with, endorsed or sponsored by SOMFY ACTIVITES SA.
